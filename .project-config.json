@@ -1,0 +1,34 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {},
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/jhsh2xggZeyNHkge6m8gYy.git",
+    "expiration": "2026-08-16T06:14:54.732Z",
+    "token": "art_v2_x_2de1ad1f95b215acd81d81419a2253ef1a062185?expires=1786860894",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "debrouille-soiree-paris",
+  "path": "/home/ubuntu/debrouille-soiree-paris",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "i3Vgc9hPtFKLVQBWTQDSbu",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "jzknbwzdc8ibW4vXwsoj2i",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "Hassen Mokdad",
+    "OWNER_OPEN_ID": "HpQCJ87vyDwozBgsyuBzMu",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "ae9a81e8-e987-4dfa-b6b8-5348e323d98a",
+    "VITE_APP_ID": "jhsh2xggZeyNHkge6m8gYy",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "Débrouille Ta Soirée à Paris",
+    "VITE_FRONTEND_FORGE_API_KEY": "chomXmSPFqKDvdH5JT2SxS",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
